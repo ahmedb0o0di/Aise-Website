@@ -104,11 +104,12 @@
                <li class="nav-item"><a class="nav-link {{ request()->routeIs('about') ? 'active' : '' }}" href="{{ route('about') }}">About</a></li>
                <li class="nav-item"><a class="nav-link {{ request()->routeIs('services') ? 'active' : '' }}" href="{{ route('services') }}">Services</a></li>
                <li class="nav-item"><a class="nav-link {{ request()->routeIs('portfolio') ? 'active' : '' }}" href="{{ route('portfolio') }}">Work</a></li>
+               <li class="nav-item"><a class="nav-link {{ request()->routeIs('pricing') ? 'active' : '' }}" href="{{ route('pricing') }}">Pricing</a></li>
                <li class="nav-item"><a class="nav-link {{ request()->routeIs('blog') ? 'active' : '' }}" href="{{ route('blog') }}">Blog</a></li>
                <li class="nav-item"><a class="nav-link {{ request()->routeIs('contact') ? 'active' : '' }}" href="{{ route('contact') }}">Contact</a></li>
             </ul>
          </div>
-         <a href="{{ route('contact') }}" class="nav-link nav-cta ms-3 d-none d-lg-inline-flex">Get Started <i class="fas fa-arrow-right ms-1"></i></a>
+         <a href="{{ route('pricing') }}" class="nav-link nav-cta ms-3 d-none d-lg-inline-flex align-items-center">Get Started <i class="fas fa-arrow-right"></i></a>
       </div>
    </nav>
 
@@ -140,6 +141,7 @@
                <ul class="ft-links">
                   <li><a href="{{ route('about') }}">About Us</a></li>
                   <li><a href="{{ route('portfolio') }}">Portfolio</a></li>
+                  <li><a href="{{ route('pricing') }}">Pricing</a></li>
                   <li><a href="{{ route('blog') }}">Blog</a></li>
                   <li><a href="{{ route('contact') }}">Contact</a></li>
                </ul>

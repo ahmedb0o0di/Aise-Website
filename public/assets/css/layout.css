@@ -117,10 +117,18 @@
   background: var(--bg2);
 }
 .nav-cta {
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   padding: 10px 22px !important;
   background: var(--primary) !important;
   color: #fff !important;
   border-radius: 100px !important;
+  line-height: 1.2;
+}
+.nav-cta i {
+  font-size: 0.85em;
+  line-height: 1;
 }
 .nav-cta:hover {
   opacity: 0.88;
